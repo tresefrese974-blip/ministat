@@ -1,0 +1,15 @@
+# локальные настройки и логи
+config.json
+overlay.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# редакторы и ОС
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
